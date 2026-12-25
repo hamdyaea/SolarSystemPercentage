@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T00:11:04.217775+01:00",
-  "reference_date": "2026-12-25",
+  "generated_at": "2026-12-26T00:10:41.664551+01:00",
+  "reference_date": "2026-12-26",
   "notice": "Historical curated dates; not live ephemerides",
   "objects": [
     {
@@ -10,7 +10,7 @@
       "image": "/pictures/terre.png",
       "last": "2026-01-03",
       "next": "2027-01-03",
-      "progress": 97.5
+      "progress": 97.8
     },
     {
       "name": "(89959) 2002 NT7",
@@ -19,7 +19,7 @@
       "image": "/pictures/nt7.gif",
       "last": "2026-05-13",
       "next": "2027-01-04",
-      "progress": 95.8
+      "progress": 96.2
     },
     {
       "name": "Encke",
@@ -28,7 +28,7 @@
       "image": "/pictures/encke.jpg",
       "last": "2023-10-12",
       "next": "2027-01-28",
-      "progress": 97.2
+      "progress": 97.3
     },
     {
       "name": "Mercury",
@@ -37,7 +37,7 @@
       "image": "/pictures/mercury.png",
       "last": "2026-11-10",
       "next": "2027-02-06",
-      "progress": 51.1
+      "progress": 52.3
     },
     {
       "name": "1862 Apollo",
@@ -46,7 +46,7 @@
       "image": "/pictures/1862Apollo.png",
       "last": "2025-05-06",
       "next": "2027-02-17",
-      "progress": 91.7
+      "progress": 91.9
     },
     {
       "name": "2020 SO",
@@ -55,7 +55,7 @@
       "image": "/pictures/2020SO.jpg",
       "last": "2026-03-24",
       "next": "2027-04-14",
-      "progress": 71.5
+      "progress": 71.8
     },
     {
       "name": "Tesla",
@@ -64,7 +64,7 @@
       "image": "/pictures/tesla.jpg",
       "last": "2025-10-24",
       "next": "2027-05-16",
-      "progress": 75.0
+      "progress": 75.2
     },
     {
       "name": "101955 Bennu",
@@ -73,7 +73,7 @@
       "image": "/pictures/bennu.gif",
       "last": "2026-04-11",
       "next": "2027-06-23",
-      "progress": 58.9
+      "progress": 59.1
     },
     {
       "name": "Ceres",
@@ -82,7 +82,7 @@
       "image": "/pictures/ceres.jpg",
       "last": "2022-12-08",
       "next": "2027-07-18",
-      "progress": 87.8
+      "progress": 87.9
     },
     {
       "name": "(162173) Ryugu",
@@ -91,7 +91,7 @@
       "image": "/pictures/Ryugu.gif",
       "last": "2026-07-08",
       "next": "2027-07-27",
-      "progress": 44.3
+      "progress": 44.5
     },
     {
       "name": "Venus",
@@ -100,7 +100,7 @@
       "image": "/pictures/venus.jpg",
       "last": "2026-12-25",
       "next": "2027-08-07",
-      "progress": 0.0
+      "progress": 0.4
     },
     {
       "name": "VT4 2020",
@@ -109,7 +109,7 @@
       "image": "/pictures/vt42020.webp",
       "last": "2026-11-21",
       "next": "2027-10-01",
-      "progress": 10.8
+      "progress": 11.1
     },
     {
       "name": "99942 Apophis",
@@ -118,7 +118,7 @@
       "image": "/pictures/apophis.jpg",
       "last": "2026-11-19",
       "next": "2027-10-09",
-      "progress": 11.1
+      "progress": 11.4
     },
     {
       "name": "3200 Phaeton",
@@ -127,7 +127,7 @@
       "image": "/pictures/phaeton.gif",
       "last": "2026-09-03",
       "next": "2028-02-09",
-      "progress": 21.6
+      "progress": 21.8
     },
     {
       "name": "Mars",
@@ -136,7 +136,7 @@
       "image": "/pictures/mars.jpg",
       "last": "2026-03-25",
       "next": "2028-02-11",
-      "progress": 40.0
+      "progress": 40.1
     },
     {
       "name": "(NEO) 2020 TY1",
@@ -145,7 +145,7 @@
       "image": "/pictures/ty1.png",
       "last": "2026-02-15",
       "next": "2028-09-16",
-      "progress": 33.2
+      "progress": 33.3
     },
     {
       "name": "2018 VP1",
@@ -154,7 +154,7 @@
       "image": "/pictures/vp1.jpg",
       "last": "2026-11-01",
       "next": "2028-10-31",
-      "progress": 7.4
+      "progress": 7.5
     },
     {
       "name": "Faye",
@@ -163,7 +163,7 @@
       "image": "/pictures/faye.jpg",
       "last": "2021-09-08",
       "next": "2029-02-05",
-      "progress": 71.4
+      "progress": 71.5
     },
     {
       "name": "16 Psyche",
@@ -181,7 +181,7 @@
       "image": "/pictures/88p.jpg",
       "last": "2026-03-23",
       "next": "2031-09-15",
-      "progress": 13.8
+      "progress": 13.9
     },
     {
       "name": "Saturn",
@@ -208,7 +208,7 @@
       "image": "/pictures/neptune.jpg",
       "last": "1876-08-26",
       "next": "2042-09-03",
-      "progress": 90.5
+      "progress": 90.6
     },
     {
       "name": "Uranus",
